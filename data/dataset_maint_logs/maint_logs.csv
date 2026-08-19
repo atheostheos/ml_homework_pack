@@ -1,0 +1,21 @@
+text,label
+аварийная остановка линии из-за перегрева подшипника валка №3,critical
+"EMERGENCY: spindle motor tripped, production halted",critical
+"утечка гидравлики на прессе P-12, масло на полу",critical
+датчик вибрации превысил порог 8.5 мм/с на насосе N-7,urgent
+"повышенный шум редуктора конвейера C-2, требуется осмотр",urgent
+"tool wear reached 198 min, replace cutter before next batch",urgent
+плановая замена фильтра на компрессоре по графику ТО,planned
+scheduled lubrication of bearing housing unit 4,planned
+калибровка датчика температуры печи по регламенту,planned
+смена завершена без замечаний,info
+оператор сменил режим резания с 1200 на 1150 rpm,info
+"shift handover completed, all parameters within spec",info
+"трещина на защитном кожухе, не влияет на работу",urgent
+"заклинивание задвижки охлаждения, риск перегрева",critical
+профилактический осмотр электрошкафа секции B,planned
+замена масла в редукторе по наработке 2000 ч,planned
+"вибрация в норме, параметры стабильны",info
+аномальный рост температуры стана +15K за 10 мин,critical
+"износ режущего инструмента 85%, замена в конце смены",urgent
+проверка натяжения ремня привода выполнена,planned
